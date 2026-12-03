@@ -1,0 +1,48 @@
+{
+    "name": "dmorenof/rick-and-morty-sdk",
+    "description": "Unofficial PHP SDK for the Rick and Morty API: characters, locations and episodes, with filters and pagination. Generated from a public Postman collection.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/dmorenof/rick-and-morty-sdk",
+    "keywords": [
+        "sdk",
+        "api-client",
+        "php",
+        "postman",
+        "sdk-runtime",
+        "rick-and-morty",
+        "postman"
+    ],
+    "authors": [
+        {
+            "name": "David Moreno Falero",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "dmorenof/sdk-runtime": "^1.14.1",
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "RickAndMortySDK\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SdkTests\\": "Tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {}
+    },
+    "scripts": {
+        "test": "phpunit -c phpunit.xml",
+        "analyse": "phpstan analyse --no-progress --memory-limit=-1"
+    }
+}
