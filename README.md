@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![PHP 8.4+](https://img.shields.io/badge/PHP-8.4%2B-777bb4.svg)](composer.json)
 [![PHPStan level max](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](phpstan.neon)
-[![Packagist](https://img.shields.io/packagist/v/dmorenof/rick-and-morty-sdk.svg)](https://packagist.org/packages/dmorenof/rick-and-morty-sdk)
+[![Packagist](https://img.shields.io/packagist/v/sdk-generator/rick-and-morty-sdk.svg)](https://packagist.org/packages/sdk-generator/rick-and-morty-sdk)
 
 **Characters, locations and episodes of the Rick and Morty API as typed PHP, no API key.**
 
@@ -17,7 +17,7 @@ Every character, location and episode of the [Rick and Morty API](https://rickan
 - Free API without a key: install and call.
 - **Checked against the live service.** The SDK called the real API for every request of the collection; the one answer that did not fit (the last page, whose `next` is `null`) led to a fix in the generator, and this version reads it.
 - **One or several.** `/character/2` answers a character and `/character/1,183` a list; the SDK types the identifier as a list and the answer as either.
-- **Generated from a public Postman collection, never edited by hand.** `src/` is produced by [sdk-generator](https://github.com/dmorenof/sdk-generator) from the Postman collection described in [contract/SOURCE.md](contract/SOURCE.md), on top of the shared [sdk-runtime](https://github.com/dmorenof/sdk-runtime): when the source changes you regenerate, you do not patch.
+- **Generated from a public Postman collection, never edited by hand.** `src/` is produced by [sdk-generator](https://github.com/sdk-generator/sdk-generator) from the Postman collection described in [contract/SOURCE.md](contract/SOURCE.md), on top of the shared [sdk-runtime](https://github.com/sdk-generator/sdk-runtime): when the source changes you regenerate, you do not patch.
 - **Typed end to end.** 8 operations and 33 typed request, answer and model classes. A request is a model whose fields are checked where you assign them (PHP 8.4 property hooks); an answer is a model; a list is a typed collection. PHPStan at the maximum level reports no error on the whole SDK.
 - **One way to fail.** An HTTP answer the contract does not declare as success is an `ApiException` that keeps the raw response and, when the API documents it, the decoded error as a model. Network failures keep their own type.
 - **Production controls included.** PSR-18 HTTP client (Guzzle by default), timeouts (30 s / 10 s by default), retries with `Retry-After`, redirect policy, middleware and per-environment servers, all in one `Configuration` object.
@@ -27,7 +27,7 @@ Every character, location and episode of the [Rick and Morty API](https://rickan
 PHP 8.4 or later.
 
 ```bash
-composer require dmorenof/rick-and-morty-sdk
+composer require sdk-generator/rick-and-morty-sdk
 ```
 
 ## Quick start
@@ -98,7 +98,7 @@ try {
 
 - [Operations catalog](docs/OPERATIONS.md)
 - [Vendor documentation](https://rickandmortyapi.com/documentation)
-- [sdk-runtime](https://github.com/dmorenof/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/dmorenof/sdk-generator)
+- [sdk-runtime](https://github.com/sdk-generator/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/sdk-generator/sdk-generator)
 - [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md)
 
 ## License
