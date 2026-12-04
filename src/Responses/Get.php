@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\Responses;
 
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     public string $characters;
     public string $episodes;

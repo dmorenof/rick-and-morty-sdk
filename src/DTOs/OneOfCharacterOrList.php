@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\DTOs;
 
-final class OneOfCharacterOrList extends \Dmorenof\SdkRuntime\OneOf
+final class OneOfCharacterOrList extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = [\RickAndMortySDK\DTOs\Character::class, \RickAndMortySDK\Collections\ListVariant2Collection::class];
     protected const array BRANCH_SCHEMAS = [

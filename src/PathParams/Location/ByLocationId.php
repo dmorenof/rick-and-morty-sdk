@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\PathParams\Location;
 
-final class ByLocationId extends \Dmorenof\SdkRuntime\DTO
+final class ByLocationId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'locationId',
