@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\DTOs;
 
-final class Origin extends \Dmorenof\SdkRuntime\DTO
+final class Origin extends \SDKGenerator\Runtime\DTO
 {
     public string $name;
     public string $url;

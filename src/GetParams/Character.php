@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\GetParams;
 
-final class Character extends \Dmorenof\SdkRuntime\DTO
+final class Character extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\Responses\Graphql\Post\Data\Characters;
 
-final class CharactersResultsResponse extends \Dmorenof\SdkRuntime\DTO
+final class CharactersResultsResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $name;
 

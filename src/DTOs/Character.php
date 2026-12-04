@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\DTOs;
 
-final class Character extends \Dmorenof\SdkRuntime\DTO
+final class Character extends \SDKGenerator\Runtime\DTO
 {
     public string $created;
     public \RickAndMortySDK\Collections\StringCollection $episode;

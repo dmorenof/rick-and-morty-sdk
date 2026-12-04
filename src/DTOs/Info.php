@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\DTOs;
 
-final class Info extends \Dmorenof\SdkRuntime\DTO
+final class Info extends \SDKGenerator\Runtime\DTO
 {
     public int $count;
     public ?string $next;

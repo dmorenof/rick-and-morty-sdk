@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RickAndMortySDK\DTOs;
 
-final class Location2 extends \Dmorenof\SdkRuntime\DTO
+final class Location2 extends \SDKGenerator\Runtime\DTO
 {
     public string $id;
 
